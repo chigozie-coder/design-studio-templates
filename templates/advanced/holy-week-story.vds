@@ -1,0 +1,14 @@
+{
+  "format": "vds", "version": 2, "name": "Holy Week: A Table Prepared", "width": 1080, "height": 1920,
+  "updatedAt": "2026-07-19T00:00:00.000Z",
+  "canvas": { "version": "6.0.0", "background": "#251F1C", "objects": [
+    { "type": "image", "left": 0, "top": 0, "width": 1080, "height": 1920, "scaleX": 1.42, "scaleY": 1.42, "src": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/open-bible-olive.png", "_vesselSrc": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/open-bible-olive.png", "crossOrigin": "anonymous", "_vesselLayerName": "Table photograph" },
+    { "type": "rect", "left": 0, "top": 0, "width": 1080, "height": 1920, "fill": "rgba(25,17,12,0.52)", "_vesselLayerName": "Cinematic veil" },
+    { "type": "rect", "left": 58, "top": 58, "width": 964, "height": 1804, "fill": "rgba(255,250,241,0)", "stroke": "rgba(255,245,227,0.72)", "strokeWidth": 2, "_vesselLayerName": "Frame" },
+    { "type": "i-text", "left": 104, "top": 138, "text": "HOLY WEEK", "fontFamily": "Manrope", "fontSize": 25, "fontWeight": "700", "charSpacing": 170, "fill": "#F0C686", "_vesselLayerName": "Kicker" },
+    { "type": "i-text", "left": 98, "top": 346, "text": "A TABLE\nPREPARED", "fontFamily": "DM Serif Display", "fontSize": 148, "fontWeight": "normal", "lineHeight": 0.78, "fill": "#FFF9ED", "_vesselLayerName": "Title" },
+    { "type": "i-text", "left": 104, "top": 1010, "text": "Join us as we remember\nthe love that made a way.", "fontFamily": "Manrope", "fontSize": 38, "fontWeight": "500", "lineHeight": 1.28, "fill": "#F6EBDD", "_vesselLayerName": "Description" },
+    { "type": "rect", "left": 104, "top": 1312, "width": 620, "height": 2, "fill": "#F0C686", "_vesselLayerName": "Rule" },
+    { "type": "i-text", "left": 104, "top": 1368, "text": "THURSDAY — SUNDAY\nYOUR CHURCH NAME", "fontFamily": "Manrope", "fontSize": 25, "fontWeight": "700", "charSpacing": 60, "lineHeight": 1.45, "fill": "#FFFFFF", "_vesselLayerName": "Details" }
+  ] }
+}

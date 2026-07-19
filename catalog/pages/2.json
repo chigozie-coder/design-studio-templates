@@ -1,0 +1,9 @@
+{
+  "page": 2,
+  "templates": [
+    { "id": "youth-night", "name": "After Hours", "level": "medium", "format": "Youth event", "size": "1080 × 1350", "tags": ["youth", "night", "modern"], "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/youth-blue-hour.png", "file": "templates/medium/youth-night.vds", "description": "An energetic youth-night poster with a strong type field and event panel." },
+    { "id": "editorial-quote", "name": "Grace Editorial", "level": "medium", "format": "Quote card", "size": "1080 × 1080", "tags": ["quote", "sermon", "editorial"], "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/editorial-paper.png", "file": "templates/medium/editorial-quote.vds", "description": "A tactile, gallery-inspired sermon quote layout that avoids generic church graphics." },
+    { "id": "vision-sunday", "name": "Make Room", "level": "advanced", "format": "Vision campaign", "size": "1920 × 1080", "tags": ["vision", "campaign", "presentation"], "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/editorial-paper.png", "file": "templates/advanced/vision-sunday.vds", "description": "A premium vision-sunday composition with modular type, framing, and layered forms." },
+    { "id": "holy-week-story", "name": "A Table Prepared", "level": "advanced", "format": "Story", "size": "1080 × 1920", "tags": ["holy week", "easter", "story"], "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/open-bible-olive.png", "file": "templates/advanced/holy-week-story.vds", "description": "A long-form Holy Week story layout with cinematic image, framing, and editable copy blocks." }
+  ]
+}

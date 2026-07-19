@@ -1,0 +1,13 @@
+{
+  "format": "vds", "version": 2, "name": "Youth Night: After Hours", "width": 1080, "height": 1350,
+  "updatedAt": "2026-07-19T00:00:00.000Z",
+  "canvas": { "version": "6.0.0", "background": "#071A44", "objects": [
+    { "type": "image", "left": 0, "top": 0, "width": 1080, "height": 1350, "scaleX": 1, "scaleY": 1, "src": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/youth-blue-hour.png", "_vesselSrc": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/youth-blue-hour.png", "crossOrigin": "anonymous", "_vesselLayerName": "Youth photograph" },
+    { "type": "rect", "left": 0, "top": 0, "width": 1080, "height": 620, "fill": "rgba(4,20,63,0.86)", "_vesselLayerName": "Headline field" },
+    { "type": "circle", "left": 834, "top": 74, "radius": 82, "fill": "#FF6B4A", "_vesselLayerName": "Coral disc" },
+    { "type": "i-text", "left": 78, "top": 103, "text": "AFTER\nHOURS", "fontFamily": "Archivo Black", "fontSize": 142, "fontWeight": "700", "lineHeight": 0.78, "fill": "#FFFFFF", "_vesselLayerName": "Youth night title" },
+    { "type": "i-text", "left": 82, "top": 421, "text": "REAL PEOPLE. REAL QUESTIONS.\nA REAL GOD WHO MEETS US HERE.", "fontFamily": "DM Sans", "fontSize": 25, "fontWeight": "700", "charSpacing": 35, "lineHeight": 1.35, "fill": "#B8D5FF", "_vesselLayerName": "Tagline" },
+    { "type": "rect", "left": 74, "top": 1089, "width": 932, "height": 150, "rx": 30, "ry": 30, "fill": "rgba(4,20,63,0.92)", "_vesselLayerName": "Info panel" },
+    { "type": "i-text", "left": 113, "top": 1127, "text": "WEDNESDAY · 6:30 PM\nSTUDENT CENTER", "fontFamily": "DM Sans", "fontSize": 31, "fontWeight": "700", "charSpacing": 24, "lineHeight": 1.25, "fill": "#FFFFFF", "_vesselLayerName": "Info" }
+  ] }
+}

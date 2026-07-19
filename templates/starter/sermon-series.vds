@@ -1,0 +1,13 @@
+{
+  "format": "vds", "version": 2, "name": "Sermon Series: The Way Home", "width": 1920, "height": 1080,
+  "updatedAt": "2026-07-19T00:00:00.000Z",
+  "canvas": { "version": "6.0.0", "background": "#E9E1D4", "objects": [
+    { "type": "image", "left": 0, "top": 0, "width": 1920, "height": 1080, "scaleX": 1, "scaleY": 1, "src": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/open-bible-olive.png", "_vesselSrc": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/open-bible-olive.png", "crossOrigin": "anonymous", "_vesselLayerName": "Bible photograph" },
+    { "type": "rect", "left": 0, "top": 0, "width": 1120, "height": 1080, "fill": "rgba(28,40,35,0.90)", "_vesselLayerName": "Text panel" },
+    { "type": "i-text", "left": 128, "top": 145, "text": "A NEW SERIES", "fontFamily": "Manrope", "fontSize": 27, "fontWeight": "700", "charSpacing": 130, "fill": "#D8AE74", "_vesselLayerName": "Kicker" },
+    { "type": "i-text", "left": 124, "top": 270, "text": "THE\nWAY HOME", "fontFamily": "DM Serif Display", "fontSize": 152, "fontWeight": "normal", "lineHeight": 0.78, "fill": "#FFF8ED", "_vesselLayerName": "Series title" },
+    { "type": "i-text", "left": 130, "top": 640, "text": "A journey through grace, belonging,\nand the God who meets us on the road.", "fontFamily": "Manrope", "fontSize": 34, "fontWeight": "500", "lineHeight": 1.35, "fill": "#D9E5DD", "_vesselLayerName": "Series description" },
+    { "type": "rect", "left": 130, "top": 844, "width": 490, "height": 2, "fill": "#D8AE74", "_vesselLayerName": "Rule" },
+    { "type": "i-text", "left": 130, "top": 887, "text": "STARTING SEPTEMBER 8 · 10AM", "fontFamily": "Manrope", "fontSize": 24, "fontWeight": "700", "charSpacing": 70, "fill": "#FFF8ED", "_vesselLayerName": "Date" }
+  ] }
+}

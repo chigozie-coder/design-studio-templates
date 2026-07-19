@@ -1,0 +1,15 @@
+{
+  "format": "vds", "version": 2, "name": "Vision Sunday: Make Room", "width": 1920, "height": 1080,
+  "updatedAt": "2026-07-19T00:00:00.000Z",
+  "canvas": { "version": "6.0.0", "background": "#102438", "objects": [
+    { "type": "rect", "left": 0, "top": 0, "width": 1920, "height": 1080, "fill": "#102438", "_vesselLayerName": "Ink background" },
+    { "type": "circle", "left": 1310, "top": -176, "radius": 540, "fill": "#E1A85B", "opacity": 0.95, "_vesselLayerName": "Sun form" },
+    { "type": "circle", "left": 1426, "top": -72, "radius": 410, "fill": "#F6EFE3", "_vesselLayerName": "Moon form" },
+    { "type": "rect", "left": 84, "top": 84, "width": 1752, "height": 912, "fill": "rgba(0,0,0,0)", "stroke": "rgba(255,255,255,0.44)", "strokeWidth": 2, "_vesselLayerName": "Frame" },
+    { "type": "i-text", "left": 144, "top": 150, "text": "VISION SUNDAY · 2026", "fontFamily": "Manrope", "fontSize": 23, "fontWeight": "700", "charSpacing": 130, "fill": "#E1A85B", "_vesselLayerName": "Kicker" },
+    { "type": "i-text", "left": 137, "top": 300, "text": "MAKE\nROOM", "fontFamily": "Bodoni Moda", "fontSize": 218, "fontWeight": "600", "lineHeight": 0.72, "fill": "#F8F1E6", "_vesselLayerName": "Headline" },
+    { "type": "i-text", "left": 151, "top": 738, "text": "FOR PEOPLE. FOR POSSIBILITY.\nFOR WHAT GOD WANTS TO DO NEXT.", "fontFamily": "Manrope", "fontSize": 31, "fontWeight": "600", "charSpacing": 40, "lineHeight": 1.35, "fill": "#DDE8EC", "_vesselLayerName": "Vision statement" },
+    { "type": "rect", "left": 150, "top": 912, "width": 410, "height": 72, "rx": 36, "ry": 36, "fill": "#E1A85B", "_vesselLayerName": "Date button" },
+    { "type": "i-text", "left": 190, "top": 934, "text": "SEPTEMBER 14 · 10AM", "fontFamily": "Manrope", "fontSize": 20, "fontWeight": "800", "charSpacing": 45, "fill": "#102438", "_vesselLayerName": "Date" }
+  ] }
+}

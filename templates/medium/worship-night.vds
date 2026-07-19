@@ -1,0 +1,15 @@
+{
+  "format": "vds", "version": 2, "name": "Worship Night: Open Heaven", "width": 1080, "height": 1350,
+  "updatedAt": "2026-07-19T00:00:00.000Z",
+  "canvas": { "version": "6.0.0", "background": "#101B23", "objects": [
+    { "type": "image", "left": 0, "top": 0, "width": 1080, "height": 1350, "scaleX": 1, "scaleY": 1, "src": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/worship-gathering.png", "_vesselSrc": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/worship-gathering.png", "crossOrigin": "anonymous", "_vesselLayerName": "Worship photograph" },
+    { "type": "rect", "left": 0, "top": 0, "width": 1080, "height": 1350, "fill": "rgba(6,16,26,0.43)", "_vesselLayerName": "Photo veil" },
+    { "type": "rect", "left": 54, "top": 52, "width": 972, "height": 1246, "fill": "rgba(0,0,0,0)", "stroke": "rgba(255,255,255,0.55)", "strokeWidth": 2, "_vesselLayerName": "Fine frame" },
+    { "type": "i-text", "left": 104, "top": 123, "text": "ONE NIGHT", "fontFamily": "Space Grotesk", "fontSize": 25, "fontWeight": "700", "charSpacing": 190, "fill": "#F7C87B", "_vesselLayerName": "Eyebrow" },
+    { "type": "i-text", "left": 98, "top": 272, "text": "OPEN\nHEAVEN", "fontFamily": "Bodoni Moda", "fontSize": 152, "fontWeight": "600", "lineHeight": 0.78, "fill": "#FFFFFF", "_vesselLayerName": "Event name" },
+    { "type": "i-text", "left": 105, "top": 777, "text": "WORSHIP · PRAYER · EXPECTATION", "fontFamily": "Space Grotesk", "fontSize": 21, "fontWeight": "600", "charSpacing": 85, "fill": "#E8E9E5", "_vesselLayerName": "Event type" },
+    { "type": "rect", "left": 104, "top": 858, "width": 490, "height": 74, "rx": 37, "ry": 37, "fill": "#F7C87B", "_vesselLayerName": "Date pill" },
+    { "type": "i-text", "left": 139, "top": 879, "text": "FRIDAY · 7:00 PM", "fontFamily": "Space Grotesk", "fontSize": 24, "fontWeight": "700", "charSpacing": 38, "fill": "#17212B", "_vesselLayerName": "Date" },
+    { "type": "i-text", "left": 104, "top": 1188, "text": "YOUR CHURCH NAME", "fontFamily": "Space Grotesk", "fontSize": 19, "fontWeight": "700", "charSpacing": 130, "fill": "#FFFFFF", "_vesselLayerName": "Church name" }
+  ] }
+}
