@@ -1,15 +1,38 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "updatedAt": "2026-07-19T00:00:00.000Z",
   "pageSize": 4,
   "totalTemplates": 8,
-  "levels": [
-    { "id": "starter", "label": "Starter", "description": "Fast, clean starting points with a strong visual system.", "count": 3 },
-    { "id": "medium", "label": "Medium", "description": "Layered editorial compositions with image, type, and detail systems.", "count": 3 },
-    { "id": "advanced", "label": "Advanced", "description": "Campaign-ready compositions with multiple visual relationships to refine.", "count": 2 }
-  ],
   "pages": [
-    { "page": 1, "url": "catalog/pages/1.json", "count": 4 },
-    { "page": 2, "url": "catalog/pages/2.json", "count": 4 }
+    {
+      "page": 1,
+      "url": "catalog/pages/1.json",
+      "count": 4
+    },
+    {
+      "page": 2,
+      "url": "catalog/pages/2.json",
+      "count": 4
+    }
+  ],
+  "levels": [
+    {
+      "id": "starter",
+      "label": "Starter",
+      "description": "Quick, polished starting points",
+      "count": 3
+    },
+    {
+      "id": "medium",
+      "label": "Medium",
+      "description": "Layered event and social compositions",
+      "count": 3
+    },
+    {
+      "id": "advanced",
+      "label": "Advanced",
+      "description": "Full art-directed visual systems",
+      "count": 2
+    }
   ]
 }

@@ -1,28 +1,12 @@
 # Vessel Design Studio Templates
 
-Public, editable `.vds` templates for Vessel Design Studio.
+An open, editable VDS template catalog for Vessel Design Studio. The catalog is paginated for fast loading and grouped by Starter, Medium, and Advanced complexity. Each template uses real editable Fabric image objects, a purposeful object stack, and an art-directed reading path rather than a single generic layout.
 
 ## Catalog
 
-The client loads the small `catalog/v1.json` index first, then requests only the selected catalog page and the selected `.vds` template. Templates are grouped by `starter`, `medium`, and `advanced` complexity so the browser does not need to download the entire catalog before opening the studio.
+- Catalog index: `catalog/v1.json`
+- Page manifests: `catalog/pages/{page}.json`
+- Templates: `templates/{level}/{template}.vds`
+- Image assets: `assets/`
 
-CDN base:
-
-`https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/`
-
-## Template format
-
-Each template is a Fabric-compatible Vessel Design Spec:
-
-```json
-{
-  "format": "vds",
-  "version": 2,
-  "name": "Template name",
-  "width": 1080,
-  "height": 1080,
-  "canvas": { "version": "6.0.0", "objects": [] }
-}
-```
-
-All template layers remain editable after loading. Generated visual assets in `assets/` were made for this catalog and are served through jsDelivr alongside the templates.
+Vessel loads the catalog from jsDelivr, fetches only the active page, and imports a template only after selection.

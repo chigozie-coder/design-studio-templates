@@ -1,9 +1,69 @@
 {
   "page": 1,
   "templates": [
-    { "id": "quiet-invitation", "name": "Quiet Invitation", "level": "starter", "format": "Instagram post", "size": "1080 × 1080", "tags": ["Sunday", "invite", "minimal"], "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/editorial-paper.png", "file": "templates/starter/quiet-invitation.vds", "description": "A quiet, flexible Sunday invitation with warm editorial color." },
-    { "id": "verse-note", "name": "Verse Note", "level": "starter", "format": "Instagram portrait", "size": "1080 × 1350", "tags": ["scripture", "quote", "pastoral"], "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/editorial-paper.png", "file": "templates/starter/verse-note.vds", "description": "A refined scripture card with generous typography and subtle forms." },
-    { "id": "sermon-series", "name": "The Way Home", "level": "starter", "format": "Sermon series", "size": "1920 × 1080", "tags": ["series", "sermon", "landscape"], "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/open-bible-olive.png", "file": "templates/starter/sermon-series.vds", "description": "A sermon-series cover that balances a real image with a clear title field." },
-    { "id": "worship-night", "name": "Open Heaven", "level": "medium", "format": "Event poster", "size": "1080 × 1350", "tags": ["worship", "night", "event"], "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/worship-gathering.png", "file": "templates/medium/worship-night.vds", "description": "A cinematic worship-night invite with an editable photo, frame, and date treatment." }
+    {
+      "id": "sunday-welcome",
+      "level": "starter",
+      "name": "Sunday, with us",
+      "format": "Instagram post",
+      "size": "1080 × 1080",
+      "tags": [
+        "welcome",
+        "Sunday",
+        "photo-led"
+      ],
+      "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/worship-gathering.png",
+      "description": "An image-led welcome card with a clear invitation, warm light, and editable service details.",
+      "file": "templates/starter/sunday-welcome.vds",
+      "objectCount": 21
+    },
+    {
+      "id": "verse-refuge",
+      "level": "starter",
+      "name": "Still / Psalm 46",
+      "format": "Instagram portrait",
+      "size": "1080 × 1350",
+      "tags": [
+        "scripture",
+        "devotional",
+        "quiet"
+      ],
+      "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/open-bible-olive.png",
+      "description": "A contemplative scripture card built around stillness, texture, and a calm reading path.",
+      "file": "templates/starter/verse-refuge.vds",
+      "objectCount": 22
+    },
+    {
+      "id": "sermon-series-path",
+      "level": "starter",
+      "name": "The way home",
+      "format": "Sermon series",
+      "size": "1920 × 1080",
+      "tags": [
+        "sermon",
+        "series",
+        "landscape"
+      ],
+      "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/open-bible-olive.png",
+      "description": "A cinematic sermon-series cover with a visual route through the message, not a generic title card.",
+      "file": "templates/starter/sermon-series-path.vds",
+      "objectCount": 22
+    },
+    {
+      "id": "worship-night",
+      "level": "medium",
+      "name": "Open Heaven",
+      "format": "Event poster",
+      "size": "1080 × 1350",
+      "tags": [
+        "worship",
+        "event",
+        "night"
+      ],
+      "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/worship-gathering.png",
+      "description": "A live, kinetic worship-night poster with a cinematic photo field and an event system that stays editable.",
+      "file": "templates/medium/worship-night.vds",
+      "objectCount": 24
+    }
   ]
 }

@@ -1,9 +1,69 @@
 {
   "page": 2,
   "templates": [
-    { "id": "youth-night", "name": "After Hours", "level": "medium", "format": "Youth event", "size": "1080 × 1350", "tags": ["youth", "night", "modern"], "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/youth-blue-hour.png", "file": "templates/medium/youth-night.vds", "description": "An energetic youth-night poster with a strong type field and event panel." },
-    { "id": "editorial-quote", "name": "Grace Editorial", "level": "medium", "format": "Quote card", "size": "1080 × 1080", "tags": ["quote", "sermon", "editorial"], "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/editorial-paper.png", "file": "templates/medium/editorial-quote.vds", "description": "A tactile, gallery-inspired sermon quote layout that avoids generic church graphics." },
-    { "id": "vision-sunday", "name": "Make Room", "level": "advanced", "format": "Vision campaign", "size": "1920 × 1080", "tags": ["vision", "campaign", "presentation"], "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/editorial-paper.png", "file": "templates/advanced/vision-sunday.vds", "description": "A premium vision-sunday composition with modular type, framing, and layered forms." },
-    { "id": "holy-week-story", "name": "A Table Prepared", "level": "advanced", "format": "Story", "size": "1080 × 1920", "tags": ["holy week", "easter", "story"], "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/open-bible-olive.png", "file": "templates/advanced/holy-week-story.vds", "description": "A long-form Holy Week story layout with cinematic image, framing, and editable copy blocks." }
+    {
+      "id": "youth-night",
+      "level": "medium",
+      "name": "After Hours",
+      "format": "Instagram portrait",
+      "size": "1080 × 1350",
+      "tags": [
+        "youth",
+        "social",
+        "event"
+      ],
+      "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/youth-blue-hour.png",
+      "description": "A high-energy youth invite with an intentionally off-grid photo, color-blocked details, and a clear signature silhouette.",
+      "file": "templates/medium/youth-night.vds",
+      "objectCount": 25
+    },
+    {
+      "id": "sermon-quote",
+      "level": "medium",
+      "name": "A Better Question",
+      "format": "Quote post",
+      "size": "1080 × 1080",
+      "tags": [
+        "quote",
+        "sermon",
+        "typography"
+      ],
+      "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/editorial-paper.png",
+      "description": "A sermon quote composition where type becomes architecture, with a real material image beneath the message.",
+      "file": "templates/medium/sermon-quote.vds",
+      "objectCount": 23
+    },
+    {
+      "id": "small-groups-table",
+      "level": "advanced",
+      "name": "Around the Table",
+      "format": "Landscape invite",
+      "size": "1920 × 1080",
+      "tags": [
+        "groups",
+        "community",
+        "photo-led"
+      ],
+      "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/worship-gathering.png",
+      "description": "A community invitation built around a real shared table, with a flexible module system for dates and locations.",
+      "file": "templates/advanced/small-groups-table.vds",
+      "objectCount": 27
+    },
+    {
+      "id": "kids-sunday",
+      "level": "advanced",
+      "name": "Little Lights",
+      "format": "Instagram post",
+      "size": "1080 × 1080",
+      "tags": [
+        "kids",
+        "family",
+        "Sunday"
+      ],
+      "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/youth-blue-hour.png",
+      "description": "A joyful children’s-ministry design with playful structure, real photo content, and practical parent-facing details.",
+      "file": "templates/advanced/kids-sunday.vds",
+      "objectCount": 26
+    }
   ]
 }
