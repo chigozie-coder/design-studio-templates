@@ -1,0 +1,21 @@
+{
+  "page": 3,
+  "templates": [
+    {
+      "id": "undiluted",
+      "level": "advanced",
+      "name": "Undiluted",
+      "format": "Event poster",
+      "size": "1080 \u00d7 1350",
+      "tags": [
+        "worship",
+        "event",
+        "typography"
+      ],
+      "thumbnail": "https://cdn.jsdelivr.net/gh/chigozie-coder/design-studio-templates@main/assets/editorial-paper.png",
+      "description": "A stripped-back worship poster built on torn typography and warm ivory paper instead of a dark photo \u2014 for gatherings about presence, not performance.",
+      "file": "templates/advanced/undiluted.vds",
+      "objectCount": 20
+    }
+  ]
+}

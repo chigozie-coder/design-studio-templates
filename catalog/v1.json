@@ -2,7 +2,7 @@
   "version": "2.0.0",
   "updatedAt": "2026-07-19T00:00:00.000Z",
   "pageSize": 4,
-  "totalTemplates": 8,
+  "totalTemplates": 9,
   "pages": [
     {
       "page": 1,
@@ -13,6 +13,11 @@
       "page": 2,
       "url": "catalog/pages/2.json",
       "count": 4
+    },
+    {
+      "page": 3,
+      "url": "catalog/pages/3.json",
+      "count": 1
     }
   ],
   "levels": [
@@ -32,7 +37,7 @@
       "id": "advanced",
       "label": "Advanced",
       "description": "Full art-directed visual systems",
-      "count": 2
+      "count": 3
     }
   ]
 }
